@@ -1,0 +1,5 @@
+Teh Tarik:3.5:10
+Kopi O:2.8:8
+Iced Latte:8.5:5
+Milo Ais:4.5:3
+Rice:2.8:4

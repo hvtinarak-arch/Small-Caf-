@@ -1,0 +1,7 @@
+2026-05-05 10:58:26: Menu item added: Teh Tarik (Qty: 10)
+2026-05-05 10:58:26: Menu item added: Kopi O (Qty: 8)
+2026-05-05 10:58:26: Menu item added: Iced Latte (Qty: 5)
+2026-05-05 10:58:26: Menu item added: Milo Ais (Qty: 3)
+2026-05-06 02:59:34: Order placed: Teh Tarik (Remaining: 9)
+2026-05-06 03:03:15: Menu item added: Rice (Qty: 4)
+2026-05-06 03:04:07: Order completed: Teh Tarik (Stock restored: 10)
